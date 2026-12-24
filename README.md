@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Mohamed
 
-<!--
-**Mabdelbaky1-lab/Mabdelbaky1-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer engineer in Riyadh. I find out what a system has to do, write the requirements and build a working version. I use Oracle APEX, SQL and Python, and I work in Arabic and English.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [Diqqa (دِقّة)](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/diqqa-id-photo-checker) | Arabic web app that checks ID card photos before printing, explains problems and crops the good ones. Built with React, TypeScript and Gemini. [Live demo](https://ai.studio/apps/6cd52e93-0e20-44e0-96bc-4f0657d417b4?fullscreenApplet=true) (Google may ask you to sign in) |
+| [OLED monitor ranking](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/oled-monitor-ranking) | Ranks 40 monitors by value, with prices from Saudi stores |
+| [Gaming PC build](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/pc-build) | A full build record, with a picture guide for fitting a rear fan |
+
+I build these with AI tools. I decide what's needed, test the result and ask for fixes until it works.
+
+### Background
+
+- 18 months in client-facing technical roles at IT companies in Saudi Arabia: requirements, integration scoping, demos and support
+- B.Sc. in Computer Engineering, Istanbul Okan University, 2025
+- Certificates: Oracle APEX Developer Professional (2025), Microsoft Python Development and Google Data Analytics
+- Graduation project: recognising traffic signs in fog, rain and low light, with Python and OpenCV
