@@ -18,3 +18,5 @@ I build these with AI tools. I decide what's needed, test the result and ask for
 - B.Sc. in Computer Engineering, Istanbul Okan University, 2025
 - Certificates: Oracle APEX Developer Professional (2025), Microsoft Python Development and Google Data Analytics
 - Graduation project: recognising traffic signs in fog, rain and low light, with Python and OpenCV
+| --- | --- |
+| [Saudi VAT number check](https://github.com/Mabdelbaky1-lab/saudi-vat-check) | Catches typing mistakes in Saudi VAT numbers. A page in Arabic and English, plus Python, JavaScript and SQL. [Live page](https://mabdelbaky1-lab.github.io/saudi-vat-check/) |
