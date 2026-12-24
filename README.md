@@ -11,7 +11,7 @@ I'm a computer engineer in Riyadh. I find out what a system has to do, write the
 | [OLED monitor ranking](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/oled-monitor-ranking) | Ranks 40 monitors by value, with prices from Saudi stores |
 | [Gaming PC build](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/pc-build) | A full build record, with a picture guide for fitting a rear fan |
 
-I build these with AI tools. I decide what's needed, test the result and ask for fixes until it works.
+I decide what a project needs, test it and improve it until it works. AI tools help me along the way.
 
 ### Background
 
