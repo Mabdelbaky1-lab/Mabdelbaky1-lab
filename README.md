@@ -1,6 +1,6 @@
 ## Hi, I'm Mohamed
 
-I'm a computer engineer in Riyadh. I find out what a system has to do, write the requirements and build a working version. I use Oracle APEX, SQL and Python, and I work in Arabic and English.
+I'm a computer engineer in Riyadh. I find out what a system has to do, write the requirements and build a working version. I use Python and SQL, and I work in Arabic and English.
 
 ### Projects
 
