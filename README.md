@@ -7,6 +7,7 @@ I'm a computer engineer in Riyadh. I find out what a system has to do, write the
 | Project | What it does |
 | --- | --- |
 | [Sofameter (صوفامتر)](https://github.com/Mabdelbaky1-lab/sofameter) | Draw your home from the sizes on your tape measure, furnish it in 3D, walk through it, and see whether the sofa gets in. In Arabic and English, built with TypeScript and three.js. [Live page](https://mabdelbaky1-lab.github.io/sofameter/) |
+| [Zumala (زملاء)](https://github.com/Mabdelbaky1-lab/zumala) | Paste one staff list and get everyone's email signature, staff card and greeting card, right in Arabic and in English. It runs in the browser and your list never leaves it. Built with TypeScript. [Live page](https://mabdelbaky1-lab.github.io/zumala/) |
 | [NoMangle](https://github.com/Mabdelbaky1-lab/nomangle) | Edit a CSV in Excel, and only your changes go into the file: zeros in front, long numbers and codes stay as they are. For Windows, in Arabic and English, built with Rust. [Download](https://github.com/Mabdelbaky1-lab/nomangle/releases/latest) |
 | [Saudi VAT number check](https://github.com/Mabdelbaky1-lab/saudi-vat-check) | Catches typing mistakes in Saudi VAT numbers. A page in Arabic and English, plus Python, JavaScript and SQL. [Live page](https://mabdelbaky1-lab.github.io/saudi-vat-check/) |
 | [Diqqa (دِقّة)](https://github.com/Mabdelbaky1-lab/portfolio/tree/main/diqqa-id-photo-checker) | Arabic web app that checks ID card photos before printing, explains problems and crops the good ones. Built with React, TypeScript and Gemini. [Live demo](https://ai.studio/apps/6cd52e93-0e20-44e0-96bc-4f0657d417b4?fullscreenApplet=true) (Google may ask you to sign in) |
@@ -17,7 +18,7 @@ I decide what a project needs, test it and improve it until it works. AI tools h
 
 ### Background
 
-- 18 months in client-facing technical roles at IT companies in Saudi Arabia: requirements, integration scoping, demos and support
+- 3 years of experience since 2023, from client-facing technical roles at IT companies in Saudi Arabia to internships and freelance projects: requirements, integration scoping, demos and support
 - B.Sc. in Computer Engineering, Istanbul Okan University, 2025
 - Certificates: Oracle APEX Developer Professional (2025), Microsoft Python Development and Google Data Analytics
 - Graduation project: recognising traffic signs in fog, rain and low light, with Python and OpenCV
