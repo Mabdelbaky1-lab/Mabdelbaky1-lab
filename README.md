@@ -20,5 +20,5 @@ I decide what a project needs, test it and improve it until it works. AI tools h
 
 - 3 years of experience since 2023, from client-facing technical roles at IT companies in Saudi Arabia to internships and freelance projects: requirements, integration scoping, demos and support
 - B.Sc. in Computer Engineering, Istanbul Okan University, 2025
-- Certificates: Oracle APEX Developer Professional (2025), Microsoft Python Development and Google Data Analytics
+- Certificates: Google Data Analytics, Microsoft Python Development, Oracle APEX Developer Professional (2025), Atlassian Agile Project Management, Aha! Product Management, and Operations Management from the Jack Welch Management Institute
 - Graduation project: recognising traffic signs in fog, rain and low light, with Python and OpenCV
