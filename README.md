@@ -2,6 +2,8 @@
 
 I'm a computer engineer in Riyadh. I find out what a system has to do, write the requirements and build a working version. I use Python, SQL and Oracle APEX (certified), and I work in Arabic and English.
 
+**[What is in your way today?](https://mabdelbaky1-lab.github.io/)** Ten everyday problems and ten small tools that answer them, on one page. In English and [Arabic](https://mabdelbaky1-lab.github.io/ar/).
+
 ### Projects
 
 | Project | What it does |
@@ -9,6 +11,7 @@ I'm a computer engineer in Riyadh. I find out what a system has to do, write the
 | [Sofameter (صوفامتر)](https://github.com/Mabdelbaky1-lab/sofameter) | Draw your home from the sizes on your tape measure, furnish it in 3D, walk through it, and see whether the sofa gets in. In Arabic and English, built with TypeScript and three.js. [Live page](https://mabdelbaky1-lab.github.io/sofameter/) |
 | [Zumala (زملاء)](https://github.com/Mabdelbaky1-lab/zumala) | Paste one staff list and get everyone's email signature, staff card and greeting card, right in Arabic and in English. It runs in the browser and your list never leaves it. Built with TypeScript. [Live page](https://mabdelbaky1-lab.github.io/zumala/) |
 | [SlowColumn (العمود البطيء)](https://github.com/Mabdelbaky1-lab/slowcolumn) | See which column makes your Excel file slow, why, and what to write instead. Your file never leaves your computer. In Arabic and English, built with Rust and WebAssembly. [Live page](https://mabdelbaky1-lab.github.io/slowcolumn/) |
+| [Whose Desk (عند مَن الطلب؟)](https://github.com/Mabdelbaky1-lab/whose-desk) | An approval process written as six readable lines: the map, the deadlines and the tests come out of the text. A demo with an invented coffee chain, with the papers a customer would get. In Arabic and English, built with Rust. [Live demo](https://mabdelbaky1-lab.github.io/whose-desk/) |
 | [Fontgraft (غرسة)](https://github.com/Mabdelbaky1-lab/fontgraft) | Mix your own coding font in the browser: letters, icons, joined signs and Arabic from different free fonts. Nothing is uploaded. Built with Rust and WebAssembly. [Live page](https://mabdelbaky1-lab.github.io/fontgraft/) |
 | [NoMangle](https://github.com/Mabdelbaky1-lab/nomangle) | Edit a CSV in Excel, and only your changes go into the file: zeros in front, long numbers and codes stay as they are. For Windows, in Arabic and English, built with Rust. [Download](https://github.com/Mabdelbaky1-lab/nomangle/releases/latest) |
 | [tfblink](https://github.com/Mabdelbaky1-lab/tfblink) | Shows which lines of your Terraform break before you update the AWS provider, and what to write instead. A page in Arabic and English, a command and a check for pull requests, built with Rust. [Live page](https://mabdelbaky1-lab.github.io/tfblink/) |
