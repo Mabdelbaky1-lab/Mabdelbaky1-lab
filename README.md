@@ -2,7 +2,7 @@
 
 I'm a computer engineer in Riyadh. I find out what a system has to do, write the requirements and build a working version. I use Python, SQL and Oracle APEX (certified), and I work in Arabic and English.
 
-**[What is in your way today?](https://mabdelbaky1-lab.github.io/)** Ten everyday problems and ten small tools that answer them, on one page. In English and [Arabic](https://mabdelbaky1-lab.github.io/ar/).
+**[What is in your way today?](https://mabdelbaky1-lab.github.io/)** Everyday problems and a small free tool for each, on one page. In English and [Arabic](https://mabdelbaky1-lab.github.io/ar/).
 
 ### Projects
 
@@ -10,6 +10,7 @@ I'm a computer engineer in Riyadh. I find out what a system has to do, write the
 | --- | --- |
 | [Sofameter (صوفامتر)](https://github.com/Mabdelbaky1-lab/sofameter) | Draw your home from the sizes on your tape measure, furnish it in 3D, walk through it, and see whether the sofa gets in. In Arabic and English, built with TypeScript and three.js. [Live page](https://mabdelbaky1-lab.github.io/sofameter/) |
 | [BothLists (قائمتان)](https://github.com/Mabdelbaky1-lab/bothlists) | Compare two Excel lists, such as your staff and the bank's file: who is missing and what differs, even when names are spelled differently or one list is in Arabic and the other in English. Nothing leaves your computer. Built with Rust and WebAssembly. [Live page](https://mabdelbaky1-lab.github.io/bothlists/) |
+| [Every Ending (كل النهايات)](https://github.com/Mabdelbaky1-lab/every-ending) | What does your football club still need? It counts every possible ending of the last match days of the Champions League and the Europa League: 150,094,635,296,999,121 of them in 2.5 milliseconds. In Arabic and English, built with Rust and WebAssembly. [Live page](https://mabdelbaky1-lab.github.io/every-ending/) |
 | [Zumala (زملاء)](https://github.com/Mabdelbaky1-lab/zumala) | Paste one staff list and get everyone's email signature, staff card and greeting card, right in Arabic and in English. It runs in the browser and your list never leaves it. Built with TypeScript. [Live page](https://mabdelbaky1-lab.github.io/zumala/) |
 | [SlowColumn (العمود البطيء)](https://github.com/Mabdelbaky1-lab/slowcolumn) | See which column makes your Excel file slow, why, and what to write instead. Your file never leaves your computer. In Arabic and English, built with Rust and WebAssembly. [Live page](https://mabdelbaky1-lab.github.io/slowcolumn/) |
 | [Whose Desk (عند مَن الطلب؟)](https://github.com/Mabdelbaky1-lab/whose-desk) | An approval process written as six readable lines: the map, the deadlines and the tests come out of the text. A demo with an invented coffee chain, with the papers a customer would get. In Arabic and English, built with Rust. [Live demo](https://mabdelbaky1-lab.github.io/whose-desk/) |
